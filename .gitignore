@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+models/
+models_sourendra/
+fine_tune_yolo.v2i.yolov11/
+Hackathon_YOLO-20260121T222448Z-1-001/
+sample_output/
+train/
